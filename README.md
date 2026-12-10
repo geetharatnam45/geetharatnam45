@@ -11,7 +11,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/Developer-Portfolio-8A2BE2?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Location-Chennai%2C%20India-00BFFF?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Location-Bengaluru%2C%20India-00BFFF?style=for-the-badge&logo=googlemaps&logoColor=white" />
 </p>
 
 </div>
