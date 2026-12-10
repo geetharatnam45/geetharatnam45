@@ -5,7 +5,7 @@
 
 # ✨ Hi, I'm Geethakumari
 
-### 💻 Frontend Developer | Java Full Stack Developer
+### 💻  Java Full Stack Developer
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Frontend+Developer;Java+Full+Stack+Developer;React+%7C+Spring+Boot+%7C+MySQL;Building+Creative+Web+Applications" alt="Typing SVG" />
 
